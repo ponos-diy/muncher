@@ -31,7 +31,7 @@ certifi==2026.11.20
     #   nicegui
 click==8.5.1
     # via uvicorn
-docutils==0.23
+docutils==0.23.1
     # via nicegui
 fastapi==0.165.0
     # via nicegui
@@ -74,7 +74,7 @@ multidict==7.2.1
     #   yarl
 nicegui==4.1.0
     # via muncher (src/pyproject.toml)
-opentelemetry-api==1.45.2
+opentelemetry-api==1.45.3
     # via fastapi
 orjson==3.13.0
     # via nicegui
