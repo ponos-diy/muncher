@@ -33,7 +33,7 @@ click==8.5.1
     # via uvicorn
 docutils==0.23.2
     # via nicegui
-fastapi==0.168.3
+fastapi==0.168.4
     # via nicegui
 frozenlist==1.8.0
     # via
@@ -102,7 +102,7 @@ python-socketio==5.20.0
     # via nicegui
 pyyaml==6.0.5
     # via uvicorn
-simple-websocket==1.1.0
+simple-websocket==1.2.1
     # via python-engineio
 starlette==1.11.2
     # via
