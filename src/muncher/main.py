@@ -643,13 +643,13 @@ def main():
     args = parse_args()
     data_store = BackupSave(folder=args.folder, basename="data.json", validator=Model.model_validate_json)
     load(data_store)
-    app.on_startup(startup_actions)
+    app.on_startup(lambda: startup_actions(data_store))
     app.on_shutdown(lambda: save(data_store))
     ui.run(host=args.host, title="muncher", reload=False)
 
-def startup_actions():
-    ui.timer(10.0, lambda: save(data_store))
-    ui.timer(24*3600.0, auto_clean_action)
+def startup_actions(data_store):
+    app.timer(10.0, lambda: save(data_store))
+    app.timer(24*3600.0, auto_clean_action)
 
 if __name__ == '__main__':
     main()
