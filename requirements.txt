@@ -12,7 +12,7 @@ aiosignal==1.4.0
     # via aiohttp
 annotated-doc==0.0.7
     # via fastapi
-annotated-types==0.8.0
+annotated-types==0.9.0
     # via pydantic
 anyio==4.16.0
     # via
@@ -33,7 +33,7 @@ click==8.5.1
     # via uvicorn
 docutils==0.23.2
     # via nicegui
-fastapi==0.169.0
+fastapi==0.170.0
     # via nicegui
 frozenlist==1.8.0
     # via
